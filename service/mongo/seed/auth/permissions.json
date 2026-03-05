@@ -1,0 +1,1 @@
+[{"_id":{"$oid":"67ddbca89e807cf03cb41467"},"user_id":{"$oid":"67c9e257530c1dba3abcd9a4"},"enabled":true,"key":"read:service.auth.admin"}]

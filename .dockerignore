@@ -1,0 +1,16 @@
+.secret/
+.vscode/
+artifact/**/*.d.ts
+artifact/**/tsconfig.tsbuildinfo
+certificate/
+container/
+node_modules/
+script/
+.gitattributes
+.gitignore
+.gitlab-ci.yml
+.nvmrc
+compose.yaml
+Dockerfile
+README.md
+stack.auth.yaml

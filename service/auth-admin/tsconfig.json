@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "outDir": "../../artifact/service/auth-admin",
+    "rootDir": ".",
+  },
+  "exclude": [
+    ".secret/",
+    "node_modules/",
+  ],
+  "extends": "../../tsconfig.json",
+  "files": [
+    "helper/is-allowed-origins.ts",
+    "helper/redirect-to-credential-login-url.ts",
+    "middleware/access-token-cookie-verification.ts",
+    "route/admin/dashboard/get.ts",
+    "route/admin/dashboard/options.ts",
+    "route/admin/get.ts",
+    "route/admin/options.ts",
+    "configuration.ts",
+    "encryption.ts",
+    "logger.ts",
+    "serve.ts",
+    "secret.ts",
+    "template.ts",
+  ]
+}

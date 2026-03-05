@@ -1,0 +1,29 @@
+doctype html
+html(lang="en")
+  head
+    base(href="/")
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1")
+    title Auth | Login
+
+    include /partial/head/htmx
+    include /partial/head/tailwindcss
+
+    //- Reload the page every 5 minutes to prevent timeouts.
+    //- Doing this ensure that a fresh nonce is generated when the old once is expiring.
+    script.
+      setTimeout(() => {
+        window.location.reload();
+      }, 300_000);
+  body
+    div(class="flex flex-col px-8 pt-8")
+      if invalidSearchParameters
+        h1(class="text-4xl") An Unrecoverable Error Occured
+        div(class="flex flex-col py-8 space-y-4")
+          div(class="flex flex-col")
+            h2(class="text-xl font-semibold") Missing or invalid configuration.
+            p This login page cannot function correctly if configuration is missing. Please ensure you have arrived here via an appropriate link.
+            a(href="javascript:history.back()", class="text-blue-500 underline mt-8") &larr; Return to the galaxy.
+      else
+        h1(class="text-4xl") Login
+        include /partial/form/login

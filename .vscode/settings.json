@@ -1,0 +1,12 @@
+{
+  "editor.formatOnSave": false,
+
+  // Files
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+
+  "jest.runMode": "on-demand",
+
+  "testing.automaticallyOpenTestResults": "neverOpen",
+}

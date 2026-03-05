@@ -1,0 +1,120 @@
+{
+  "tasks": [
+    {
+      "label": "tsc: watch auth middleware",
+      "type": "shell",
+      "command": "node_modules/.bin/tsc",
+      "args": ["--noEmit", "--preserveWatchOutput", "--project", "package/auth-middleware", "--watch"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$tsc-watch"],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tsc: watch auth application",
+      "type": "shell",
+      "command": "node_modules/.bin/tsc",
+      "args": ["--noEmit", "--preserveWatchOutput", "--project", "service/application", "--watch"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$tsc-watch"],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tsc: watch auth admin",
+      "type": "shell",
+      "command": "node_modules/.bin/tsc",
+      "args": ["--noEmit", "--preserveWatchOutput", "--project", "service/dashboard", "--watch"],
+      "group": "build",
+      "problemMatcher": ["$tsc-watch"],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tsc: watch all",
+      "dependsOn": [
+        "tsc: watch package auth-middleware",
+        "tsc: watch service application",
+        "tsc: watch service dashboard"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$tsc-watch"],
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tailwindcss: watch service application",
+      "type": "shell",
+      "command": "npx @tailwindcss/cli --input ./style.css --output ./public/stylesheet.css --watch",
+      "options": {
+        "cwd": "${workspaceFolder}/service/application"
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tailwindcss: watch service dashboard",
+      "type": "shell",
+      "command": "npx @tailwindcss/cli --input ./style.css --output ./public/stylesheet.css --watch",
+      "options": {
+        "cwd": "${workspaceFolder}/service/dashboard"
+      },
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    },
+    {
+      "label": "tailwindcss: watch all",
+      "dependsOn": [
+        "tailwindcss: watch service application",
+        "tailwindcss: watch service dashboard"
+      ],
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": true,
+        "clear": false
+      }
+    }
+  ],
+  "version": "2.0.0"
+}

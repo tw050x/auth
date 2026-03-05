@@ -1,0 +1,9 @@
+
+# Directories
+node_modules/
+
+# Files
+*.ts
+!*.d.ts
+tsconfig.json
+tsconfig.tsbuildinfo

@@ -1,0 +1,12 @@
+
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Javascript files
+*.js
+
+# Public files
+public/stylesheet.css

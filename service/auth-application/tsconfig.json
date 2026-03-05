@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "outDir": "../../artifact/service/auth-application",
+    "rootDir": ".",
+  },
+  "exclude": [
+    ".secret/",
+    "node_modules/",
+  ],
+  "extends": "../../tsconfig.json",
+  "files": [
+    "helper/generate-encrypted-form-state.ts",
+    "helper/generate-token-authorise-redirect-url.ts",
+    "helper/generate-token-refresh-redirect-url.ts",
+    "helper/generate-nonce.ts",
+    "helper/is-allowed-domain.ts",
+    "helper/is-allowed-origins.ts",
+    "route/credentials/login/get.ts",
+    "route/credentials/login/options.ts",
+    "route/credentials/login/post.ts",
+    "route/generate/nonce/post.ts",
+    "route/index/get.ts",
+    "route/token/authorise/get.ts",
+    "route/token/refresh/get.ts",
+    "configuration.ts",
+    "cookie.ts",
+    "database.ts",
+    "encryption.ts",
+    "logger.ts",
+    "secret.ts",
+    "serve.ts",
+    "template.ts",
+  ]
+}

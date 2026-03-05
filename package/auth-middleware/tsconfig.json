@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "rootDir": ".",
+  },
+  "exclude": [
+    ".secret/",
+    "node_modules/",
+  ],
+  "extends": "../../tsconfig.json",
+  "files": [
+    "middleware/verify-access-token-cookie.ts",
+    "middleware/verify-id-token-cookie.ts",
+    "index.ts",
+    "middleware.ts",
+  ]
+}

@@ -1,0 +1,49 @@
+
+services:
+
+  mongo:
+    env_file:
+      - path: service/mongo/.env
+        required: true
+    image: mongo:7.0.16
+    mem_limit: 100mb
+    ports:
+      - 27017:27017
+    volumes:
+      - type: bind
+        source: ./service/mongo/data
+        target: /data/db
+
+  auth-admin:
+    build:
+      context: .
+      dockerfile: container/service/auth-admin/Dockerfile
+    command: [ "tsx", "--inspect=0.0.0.0:9229", "--watch-path=/srv", "serve.ts" ]
+    mem_limit: 100mb
+    ports:
+      - 9020:9020
+      - 9021:9229
+    volumes:
+      - source: ./log/auth-admin
+        target: /log
+        type: bind
+      - source: ./service/auth-admin
+        target: /srv
+        type: bind
+
+  auth-application:
+    build:
+      context: .
+      dockerfile: container/service/auth-application/Dockerfile
+    command: [ "tsx", "--inspect=0.0.0.0:9229", "--watch-path=/srv", "serve.ts" ]
+    ports:
+      - 9010:9010
+      - 9011:9229
+    mem_limit: 100mb
+    volumes:
+      - source: ./log/auth-application
+        target: /log
+        type: bind
+      - source: ./service/auth-application
+        target: /srv
+        type: bind

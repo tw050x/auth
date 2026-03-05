@@ -1,0 +1,27 @@
+{
+  "configurations": [
+    {
+      "name": "Debug Auth Application Service",
+      "type": "node",
+      "request": "attach",
+      "restart": true,
+      "port": 9011,
+      "address": "localhost",
+      "localRoot": "${workspaceFolder}/service/application",
+      "remoteRoot": "/srv",
+      "timeout": 10000,
+    },
+    {
+      "name": "Debug Auth Dashboard Service",
+      "type": "node",
+      "request": "attach",
+      "restart": true,
+      "port": 9021,
+      "address": "localhost",
+      "localRoot": "${workspaceFolder}/service/dashboard",
+      "remoteRoot": "/srv",
+      "timeout": 10000,
+    },
+  ],
+  "version": "0.2.0"
+}

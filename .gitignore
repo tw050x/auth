@@ -1,0 +1,25 @@
+
+# Terraform directories and files
+.terraform/
+*.tfvars
+
+# Environment files
+.secret
+
+# Ignore all .env files except .env.example
+.env.*
+!.env.example
+
+# Ignore all artifacts
+artifact/
+certificate/
+coverage/
+log/
+tmp/
+
+# Ignore node_modules
+node_modules/
+
+# Yarn files
+.yarn/install-state.gz
+yarn-error.log

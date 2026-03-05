@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "composite": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "rootDir": ".",
+    "strict": true,
+    "target": "ES2022",
+  },
+  "exclude": [
+    ".vscode/",
+    ".yarn",
+    "application/",
+    "artifact/",
+    "certificate/",
+    "container/",
+    "configuration/",
+    "log/",
+    "node_modules/",
+    "script/",
+    "service/",
+    "tmp/",
+  ],
+  "references": [
+    { "path": "./package/auth-middleware" },
+    { "path": "./service/auth-admin" },
+    { "path": "./service/auth-application" },
+  ]
+}
