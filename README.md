@@ -14,9 +14,9 @@ yarn install
 
 ### Packages
 
-* [auth-middleware](./packages/auth-middleware): Middleware for authenticating requests to a server
+* auth-middleware: Middleware for authenticating requests to a server
 
 ### Services
 
-* [auth-admin](./service/auth-application): A service for managing/auditing the auth-application service
-* [auth-application](./service/auth-application): A service for authenticating and authorizing users
+* auth-admin: A service for managing/auditing the auth-application service
+* auth-application: A service for authenticating and authorizing users
