@@ -6,7 +6,7 @@ services:
       - path: service/mongo/.env
         required: true
     image: mongo:7.0.16
-    mem_limit: 100mb
+    mem_limit: 512mb
     ports:
       - 27017:27017
     volumes:
